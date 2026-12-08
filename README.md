@@ -99,7 +99,7 @@ As an API endpoint: Yes. Save the appointment check as an endpoint in Cotlet and
 
 #### How do I connect Fresha to QuickBooks or Xero so my accountant stops asking for exports?
 
-Partly. Fresha has its own Xero and QuickBooks syncs for sales, payments, payouts, fees and team pay. With Cotlet, your agent can also read your Fresha reports and enter the totals in QuickBooks or Xero, or list what does not match. Nothing changes until you say yes.
+Yes. Fresha has its own Xero and QuickBooks syncs for sales, payments, payouts, fees and team pay. With Cotlet, an automation reads your Fresha reports every day, enters the totals in QuickBooks or Xero and flags what does not match. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read last week's Fresha sales and payments report and list anything that is missing in QuickBooks. Do not enter anything yet."
 
@@ -149,13 +149,13 @@ As an API endpoint: Yes. Save the read as an endpoint in Cotlet and call it ever
 
 #### Can an AI answer my clients' messages and write notes on their Fresha profile for me?
 
-Partly. Fresha's AI Concierge replies to client messages on a paid plan. With Cotlet, your agent reads a client's profile and recent visits in Fresha, drafts the reply and adds the note on the profile. Nothing is sent until you say yes.
+Yes. Fresha's AI Concierge replies to client messages on a paid plan. With Cotlet, your agent reads a client's profile and recent visits in Fresha, replies to the message and adds the note on the profile. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read this client's Fresha profile and last visits, draft a reply to her message and add a short note to her profile. Show me both first."
 
 #### Can AI be my receptionist for Fresha: answer calls, book into my calendar and reply to reviews?
 
-Partly. Fresha's AI Concierge answers calls and messages and books into your calendar on a paid plan. Cotlet does not answer calls. With Cotlet, your agent can read new reviews in Fresha and draft each reply. Nothing is sent until you say yes.
+Partly. Fresha's AI Concierge answers calls and messages and books into your calendar on a paid plan. Cotlet does not answer calls. With Cotlet, your agent reads new reviews in Fresha and posts each reply. Nothing is published until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List my new Fresha reviews and draft a short, friendly public reply for each one."
 
@@ -163,7 +163,7 @@ As an API endpoint: Yes. Save the review read as an endpoint in Cotlet and call 
 
 #### Can AI fill a slot in Fresha automatically when someone cancels, from my waitlist?
 
-Partly. Fresha has a waitlist screen where clients wait for an open slot. With Cotlet, your agent sees the cancellation, finds waitlist entries that fit the slot and drafts a message to the first one. Nothing is sent until you say yes.
+Yes. Fresha has a waitlist screen where clients wait for an open slot. With Cotlet, an automation checks for cancellations every 15 minutes, finds waitlist entries that fit the slot and sends a message to the first one. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Check today's Fresha cancellations, find waitlist entries that fit each open slot and draft a message for the best match."
 
@@ -173,7 +173,7 @@ As an API endpoint: Yes. Save the cancellation check as an endpoint in Cotlet an
 
 #### Can AI find my lapsed clients in Fresha and send them a win-back message?
 
-Partly. Fresha has blast campaigns and a Client insights report on its own. With Cotlet, your agent finds clients with no visit in 60 days and nothing booked, and drafts a personal message for each. Nothing is sent until you say yes.
+Yes. Fresha has blast campaigns and a Client insights report on its own. With Cotlet, an automation finds clients with no visit in 60 days and nothing booked, and sends each a personal message every week. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Find Fresha clients with no visit in 60 days and no future booking, and draft a short win-back message for each."
 
@@ -207,7 +207,7 @@ As an API endpoint: Yes. Save the pay read as an endpoint in Cotlet and call it 
 
 #### How do I change prices for all my Fresha services at once, including appointments already booked?
 
-Partly. Fresha's catalog has bulk edit for service prices. With Cotlet, your agent can also open the appointments already booked and change each price in your signed-in account. Nothing changes until you say yes to the list.
+Yes. Fresha's catalog has bulk edit for service prices. With Cotlet, your agent also opens the appointments already booked and changes each price in your signed-in account. Nothing is changed until you say yes. Then it does the whole list itself.
 
 Ask your agent: "List every upcoming Fresha appointment for the haircut service and show the new price at 45. Wait for my OK before changing anything."
 
@@ -229,7 +229,7 @@ Ask your agent: "Save every Fresha client form and review to files, one per clie
 
 #### How do I import my client list and services into Fresha from my old booking system?
 
-Partly. Fresha imports client lists and products, but its help centre shows no import for services. With Cotlet, your agent adds the services one by one from your spreadsheet. Nothing is created until you say yes.
+Yes. Fresha imports client lists and products, but its help centre shows no import for services. With Cotlet, your agent adds the services one by one from your spreadsheet. Nothing is created until you say yes. Then it adds the whole list itself.
 
 Ask your agent: "Take the services in this spreadsheet and add each one to Fresha with its price and duration. Show me the first five first."
 
